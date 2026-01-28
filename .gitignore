@@ -1,0 +1,36 @@
+# Build and install directories
+build/
+install/
+log/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+*.egg-info/
+dist/
+.pytest_cache/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# ROS
+devel/
+*.bag
+*.db3
+
+# Zone Identifier files (Windows)
+*.Zone.Identifier
+
+# Temporary files
+*.tmp
+*.bak
